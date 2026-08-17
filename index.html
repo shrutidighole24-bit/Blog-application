@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog-Application</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html"class="logo">Blog<span>Space</span> </a>
+
+         <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+         </nav>
+    </header>
+
+    <section>
+        <div class="hero-content">
+            <p class="tag">WRITE . SHARE . INSPIRE</p>
+            <h1>share your ideas with the world.</h1>
+            <p>Discover useful stories,experiences and ideas form our growing community of writers.</p>
+            <a href="create-blog.html" class="btn">Start Writing</a>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="section-head">
+            <div>
+                <p class="tag">LATEST POSTS</p>
+                <h2>Featured Blogs</h2>
+            </div>
+
+            <input type="search" id="searchInput" class="search" placeholder="search blogs...">
+        </div>
+
+        <div id="blogList" class="blog-grid">
+            <article
+             class="blog-card" data-title="Learning JavaScript">
+             <div class="blog-image">JS</div>
+             <div class="card-content">
+                <span class="category">Technology</span>
+                <h3>Learning JavaScript</h3>
+                <p>Simple tips for statrting your JavaScript journey and building interactive websites. </p>
+                <small>By Admin . 5 min read</small>
+             </div>
+            </article>
+
+         <article class="blog-card"data-title="Student Productivity">
+            <div class="blog-image">PRO</div>
+            <div class="card-content">
+                <span class="category">Productivity</span>
+                <h3>Student Productivity</h3> 
+                <p>Practicals habit that can help students manage study, projects and daily tasks.</p>
+                <small>
+                    by Admin . 4 min read
+                </small>
+            </div>
+         </article>
+
+         <article class="blog-card" data-title="Web Development Roadmap">
+            <div class="blog-image">WEB</div>
+            <div class="card-content">
+                <span class="category">Development</span>
+                <h3>Web Development Roadmap</h3>
+                <p>A beginer-friendly roadmap covering frontend and backend web development.</p>
+                <small>By Admin . 6 min read</small>
+            </div>
+         </article>
+        </div>
+
+        <p id="noResults" class="no-results hidden">No blog found.</p>
+    </section>
+    
+<footer>
+    <p>© 2026 BlogSpace. All Rights Reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

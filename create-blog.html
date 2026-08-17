@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogSpace- create-Blog</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html"class="logo">Blog<span>Space</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+    
+    <main class="container create-container" >
+        <form class="create-card"id="blogForm">
+            <p class="tag">CREATE NEW POST</p> 
+            <h1>Write Your Blog</h1>
+            <label for="blogTitle">Blog Title</label>
+            <input type="text"id="blogTitle"placeholder="Enter blog title"required>
+            <label for="blogCategory">Category</label>
+            <select id="blogCategory"required>
+                <option value="">Select Category</option>
+                <option value="">Technology</option>
+                <option value="">Education</option>
+                <option value="">Productivity</option>
+                <option value="">Travel</option>
+                <option value="">Other</option>
+            </select>
+
+            <label for="blogContent">Blog Content</label>
+            <textarea id="blogContent"rows="12"placeholder="Write your blog here..." required></textarea>
+
+            <div class="form-row">
+                <button type="submit"class="btn">Publish Blog</button>
+                <a href="dashboard.html"class="cancel-btn">Cancel</a>
+            </div>
+
+            <p class="form-message"id="blogMessage"></p>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
