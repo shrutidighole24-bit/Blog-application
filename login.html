@@ -20,28 +20,47 @@
     
     <main class="auth-container">
         <form class="auth-card" id="loginForm">
-            <p class="tag">WELCOME BACK</p>
-            <h1>Login</h1>
 
-            <p class="muted">
-                Sign into manage your blogs.
-            </p>
+    <p class="tag">WELCOME BACK</p>
 
-            <label for="loginEmail">Email</label>
+    <h1>Login</h1>
 
-            <input type="email" id="loginEmail" placeholder="Enter your email" required>
-            
-            <button
-            type="submit"
-            class="btn-full">
-            Login
-            </button>
+    <p class="muted">
+        Sign into manage your blogs.
+    </p>
 
-            <p class="center">
-                Don't have an account?
-                <a href="register.html">Register</a>
-            </p>
-        </form>
+    <label for="loginEmail">Email</label>
+
+    <input
+        type="email"
+        id="loginEmail"
+        placeholder="Enter your email"
+        required
+    >
+
+    <label for="loginPassword">Password</label>
+
+    <input
+        type="password"
+        id="loginPassword"
+        placeholder="Enter your password"
+        required
+    >
+
+    <button
+        type="submit"
+        class="btn-full">
+        Login
+    </button>
+
+    <p id="loginMessage" class="center"></p>
+
+    <p class="center">
+        Don't have an account?
+        <a href="register.html">Register</a>
+    </p>
+
+</form>
     </main>
 
     <script src="script.js"></script>

@@ -1,69 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BlogSpace-Dashboard</title>
+
+    <title>BlogSpace - Dashboard</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header class="navbar">
-        <a href="index.html"class="logo">
+
+        <a href="index.html" class="logo">
             Blog<span>Space</span>
         </a>
 
         <nav>
             <a href="index.html">Home</a>
-            <a href="create-blog.html"class="nav-btn">+ Crate Blog</a>
+
+            <a href="create-blog.html" class="nav-btn">
+                + Create Blog
+            </a>
         </nav>
+
     </header>
 
-    <main class="container dashboard">
-        <section class="dashboard-top">
-            <div>
-                <p class="tag">MY DASHBOARD</p>
-                <h1>Welcome, Blogger</h1>
-                <p class="muted"></p>Manage your posts from one place.</p>
-            </div>
 
-            <a href="create-blog.html"class="btn">Create New Blog</a>
+    <main class="container dashboard">
+
+        <section class="dashboard-top">
+
+            <div>
+
+                <p class="tag">
+                    MY DASHBOARD
+                </p>
+
+                <h1>
+                    Welcome, Blogger
+                </h1>
+
+                <p class="muted">
+                    Manage your posts from one place.
+                </p>
+
+            </div>
+          <a href="create-blog.html"
+           class="nav-btn"
+           onclick="sessionStorage.removeItem('editBlogId')">
+           + Create Blog
+</a>
+
         </section>
+
 
         <section>
-            <h2>My Blogs</h2>
 
-            <div id="dashboardBlogs" class="dashboard-list">
-                <article class="dashboard-item">
-                    <div>
-                        <span class="category">Technology</span>
-                        <h3>Learning JavaScript</h3>
+            <h2>
+                My Blogs
+            </h2>
 
-                        <p>Published . Today</p>
-                    </div>
 
-                    <div class="actions">
-                        <button class="small-btn edit-btn">Edit</button>
-                        <button class="small-btn delete-btn">Delete</button>
-                    </div>
-                </article>
+            <!-- Blogs will appear here -->
 
-                <article class="dashboard-item">
-                    <div>
-                        <span class="category">Productivity</span>
-                        <h3>Student</h3>
-                        <p>Published . Yesterday</p>
-                    </div>
+            <div
+                id="dashboardBlogs"
+                class="dashboard-list">
 
-                    <div class="actions">
-                        <button class="small-btn delete-btn">Delete</button>
-                    </div>
-                </article>
+                <p id="loadingMessage">
+                    Loading blogs...
+                </p>
+
             </div>
+
         </section>
+
     </main>
 
-    <script src="script.js"></script>
-    
+
+    <script>
+    if (sessionStorage.getItem("loggedIn") !== "true") {
+        window.location.href = "login.html";
+    }
+</script>
+
+<script>
+    if (sessionStorage.getItem("loggedIn") !== "true") {
+        window.location.href = "login.html";
+    }
+</script>
+
+<script src="script.js"></script>
+
 </body>
+
 </html>
